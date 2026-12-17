@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Quest — Learn Python While Loops for Kids | LearnFun</title>
+<meta name="description" content="An interactive comic-book adventure that teaches kids (ages 9–14) Python while loops: build a Loop Machine, trace code step by step, debug infinite loops and code a guessing game. By LearnFun.">
+<link rel="canonical" href="https://learnfun.in/while-loop-quest/">
+<meta name="theme-color" content="#ffd23f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loop Quest — Python While Loops for Kids | LearnFun">
+<meta property="og:description" content="Kids learn Python while loops by building, tracing and debugging — with music, comics and a robot coach.">
+<meta property="og:url" content="https://learnfun.in/while-loop-quest/">
+<meta property="og:site_name" content="LearnFun">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔁%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Bangers&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Loop Quest: Python While Loops for Kids",
+  "description": "Interactive lesson teaching Python while loops through a Loop Machine, step-by-step tracing, debugging and a guessing-game project.",
+  "educationalLevel": "Grades 4–8",
+  "inLanguage": "en",
+  "teaches": ["while loops", "loop conditions", "infinite loops", "accumulators", "break", "tracing code"],
+  "provider": {
+    "@type": "EducationalOrganization",
+    "name": "LearnFun",
+    "url": "https://learnfun.in",
+    "telephone": "+91-88396-94312"
+  }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js" defer></script>
+<script src="js/audio.js" defer></script>
+<script src="js/questions.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#stage">Skip to lesson</a>
+
+<header class="topbar">
+  <button class="brand" id="homeBtn" aria-label="Loop Quest home — world map">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#ffd23f" stroke="#1b1b2f" stroke-width="3"/><path d="M12 20a8 8 0 1 1 3 6.2" fill="none" stroke="#1b1b2f" stroke-width="3.5" stroke-linecap="round"/><path d="M9 24l6 3 1-6" fill="none" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/></svg>
+    <span>LOOP <b>QUEST</b></span>
+  </button>
+  <div class="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100"><i id="bar"></i></div>
+  <div class="stat" title="Stars"><span aria-hidden="true">⭐</span><span id="stars">0</span><span class="sr"> stars</span></div>
+  <div class="stat hide-m hide-f" title="Win streak"><span aria-hidden="true">🔥</span><span id="streak">0</span><span class="sr"> in a row</span></div>
+  <button class="iconbtn" id="replayBtn" aria-label="Replay Loopy's message">🔊</button>
+  <button class="iconbtn" id="musicBtn" aria-label="Music on or off" aria-pressed="true"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <button class="iconbtn" id="focusBtn" aria-label="Focus mode" aria-pressed="false">🎯</button>
+  <div class="more">
+    <button class="iconbtn" id="moreBtn" aria-label="More options" aria-expanded="false" aria-controls="menu">☰</button>
+    <div class="menu" id="menu">
+      <button data-go="map">🗺️ World map</button>
+      <button data-go="review">🔁 Fix-it review</button>
+      <button data-go="books">📚 Book shelf &amp; parents</button>
+      <button id="teacherBtn">🧑‍🏫 Teacher view</button>
+      <button id="sfxBtn" aria-pressed="true">🎵 Sound effects: on</button>
+      <button id="voiceBtn" aria-pressed="true">🗣️ Voice coach: on</button>
+      <label for="vol">🔉 Volume</label>
+      <input id="vol" type="range" min="0" max="1" step="0.05" value="0.7">
+      <a href="https://learnfun.in" rel="noopener">🌐 learnfun.in</a>
+    </div>
+  </div>
+</header>
+
+<main id="stage" tabindex="-1" aria-live="polite"></main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="font-size:20px">Loop Quest by LearnFun</strong>
+      <p>Children learn Python <em>while loops</em> by building, predicting, tracing and debugging — not by memorising. Suitable for Grades 4–8 (CBSE, ICSE, IB, IGCSE).</p>
+      <a class="btn pink" href="https://wa.me/918002416363?text=Hi%20LearnFun%2C%20I%27d%20like%20to%20book%20a%20demo%20class" rel="noopener">📅 Book a Demo Class</a>
+    </div>
+    <div>
+      <strong>Contact LearnFun</strong>
+      <p>WhatsApp: <a href="https://wa.me/918002416363" rel="noopener">+91 80024 16363</a><br>
+      Contact phone: <a href="tel:+918839694312">+91 88396 94312</a><br>
+      Website: <a href="https://learnfun.in" rel="noopener">learnfun.in</a></p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <p><a href="#" data-go="map">World map</a><br><a href="#" data-go="books">Books that inspired us</a><br><a href="#" id="teacherLink">Teacher view</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/918002416363" rel="noopener" aria-label="Chat with LearnFun on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" stroke="#1b1b2f" stroke-width="2" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z"/><path fill="#25d366" d="M11.6 9.5c.3-.6.6-.6 1-.6h.7c.2 0 .5 0 .7.6l1 2.4c.1.3 0 .6-.1.8l-.8.9c-.2.2-.2.5 0 .8a8.6 8.6 0 0 0 4.3 3.8c.3.1.6.1.8-.1l1-1.2c.2-.3.5-.3.8-.2l2.4 1.1c.3.2.5.3.5.5 0 .7-.2 1.6-1 2.2-.8.6-2.3 1-4.3.2a14 14 0 0 1-6.6-6c-1-1.8-.9-3.4-.2-4.6z"/></svg>
+  <span>WhatsApp us</span>
+</a>
+
+<div class="overlay" id="teacher" role="dialog" aria-modal="true" aria-labelledby="tTitle"><div class="panel" id="teacherBody"></div></div>
+<div class="overlay" id="jamBox" role="dialog" aria-modal="true" aria-labelledby="jamTitle"><div class="panel" id="jamBody"></div></div>
+<div class="pop" id="pop" aria-hidden="true">POP!</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<noscript><p style="padding:20px;font-size:20px">Loop Quest needs JavaScript turned on to play. You can still <a href="https://wa.me/918002416363">contact LearnFun on WhatsApp</a>.</p></noscript>
+</body>
+</html>

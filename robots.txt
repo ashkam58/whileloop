@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://learnfun.in/while-loop-quest/sitemap.xml
